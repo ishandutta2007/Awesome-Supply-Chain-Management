@@ -53,7 +53,7 @@ The **Global Supply Chain Visibility & Control Tower market** is estimated at **
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![n8n stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | **[n8n](https://github.com/n8n-io/n8n)** | Workflow automation for exception alerts, carrier delay notifications to Slack/Teams, and cross-system ERP/WMS synchronization. |
 | [![Grafana stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | **[Grafana](https://github.com/grafana/grafana)** | Leading open-source real-time observability and dashboarding platform used to visualize live IoT cold-chain telemetry, fleet GPS maps, and SLA alerts. |
