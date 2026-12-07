@@ -1,0 +1,224 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing lines -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="x1" values="-1;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Particle gradient -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Glow filter for title -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Subtle glow for subtitle -->
+    <filter id="subtleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated grid pattern -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)">
+      <animate attributeName="x" values="0;-40" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="0;-40" dur="20s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  
+  <!-- Flowing horizontal lines (background animation) -->
+  <g opacity="0.15">
+    <line x1="0" y1="60" x2="1200" y2="60" stroke="url(#flowGradient)" stroke-width="2">
+      <animate attributeName="y1" values="60;80;60" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="60;80;60" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="140" x2="1200" y2="140" stroke="url(#flowGradient)" stroke-width="1.5">
+      <animate attributeName="y1" values="140;160;140" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="140;160;140" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="220" x2="1200" y2="220" stroke="url(#flowGradient)" stroke-width="2">
+      <animate attributeName="y1" values="220;200;220" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="220;200;220" dur="3.5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Floating particles -->
+  <g filter="url(#glow)">
+    <!-- Particle 1 -->
+    <circle cx="100" cy="80" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100;120;100" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 2 -->
+    <circle cx="300" cy="180" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="180;200;180" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="300;280;300" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 3 -->
+    <circle cx="500" cy="50" r="4" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="50;70;50" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="500;520;500" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 4 -->
+    <circle cx="700" cy="250" r="2.5" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="250;230;250" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="700;720;700" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 5 -->
+    <circle cx="900" cy="100" r="3.5" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="100;80;100" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="900;880;900" dur="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 6 -->
+    <circle cx="1100" cy="180" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="180;200;180" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1080;1100" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 7 -->
+    <circle cx="150" cy="260" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="260;240;260" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="150;130;150" dur="9.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 8 -->
+    <circle cx="400" cy="280" r="2.5" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="280;260;280" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="400;420;400" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 9 -->
+    <circle cx="600" cy="20" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="20;40;20" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="600;580;600" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 10 -->
+    <circle cx="850" cy="30" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="30;50;30" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="850;870;850" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Connecting lines between particles (subtle network effect) -->
+  <g stroke="#58a6ff" stroke-width="0.5" opacity="0.08">
+    <line x1="100" y1="80" x2="300" y2="180">
+      <animate attributeName="opacity" values="0;0.08;0" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="300" y1="180" x2="500" y2="50">
+      <animate attributeName="opacity" values="0;0.08;0" dur="7s" repeatCount="indefinite"/>
+    </line>
+    <line x1="500" y1="50" x2="700" y2="250">
+      <animate attributeName="opacity" values="0;0.08;0" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="700" y1="250" x2="900" y2="100">
+      <animate attributeName="opacity" values="0;0.08;0" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="900" y1="100" x2="1100" y2="180">
+      <animate attributeName="opacity" values="0;0.08;0" dur="5.5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="125" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="48" 
+        font-weight="800" 
+        fill="url(#titleGradient)" 
+        text-anchor="middle" 
+        dominant-baseline="middle"
+        filter="url(#glow)">
+    Awesome Supply Chain Management
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="175" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="18" 
+        font-weight="400" 
+        fill="url(#subtitleGradient)" 
+        text-anchor="middle" 
+        dominant-baseline="middle"
+        filter="url(#subtleGlow)">
+    📦 SaaS & Open-Source Platforms for End-to-End Visibility & Control Towers
+  </text>
+  
+  <!-- Decorative accent bars - FOREGROUND -->
+  <g>
+    <rect x="450" y="210" width="300" height="3" rx="1.5" fill="url(#titleGradient)" opacity="0.6">
+      <animate attributeName="width" values="300;150;300" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="450;525;450" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="450" y="210" width="300" height="1" rx="0.5" fill="#58a6ff" opacity="0.3"/>
+  </g>
+  
+  <!-- Version/date badge - FOREGROUND -->
+  <g>
+    <rect x="530" y="225" width="140" height="28" rx="14" fill="#21262d" opacity="0.9" stroke="#30363d"/>
+    <text x="600" y="242" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="12" 
+          font-weight="500" 
+          fill="#8b949e" 
+          text-anchor="middle" 
+          dominant-baseline="middle">
+      Updated Dec 2026
+    </text>
+  </g>
+  
+  <!-- Subtle corner accents -->
+  <g stroke="#58a6ff" stroke-width="2" fill="none" opacity="0.3">
+    <path d="M 30 30 h 60 M 30 30 v 60"/>
+    <path d="M 1170 30 h -60 M 1170 30 v 60"/>
+    <path d="M 30 270 h 60 M 30 270 v -60"/>
+    <path d="M 1170 270 h -60 M 1170 270 v -60"/>
+  </g>
+</svg>
